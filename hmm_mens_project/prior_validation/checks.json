@@ -1,0 +1,6 @@
+{
+  "future_perturbation_checks_passed": 480,
+  "selection_inputs": "validation scores only; test transformation after selection",
+  "training_labels": "truth used only to map state names for evaluation",
+  "complete": true
+}

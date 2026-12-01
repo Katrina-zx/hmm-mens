@@ -1,0 +1,31 @@
+{
+  "p": 50,
+  "training": [
+    240,
+    400
+  ],
+  "validation": 200,
+  "test": 400,
+  "replications": 40,
+  "seed": 2027010100,
+  "cases": [
+    "shared",
+    "permuted",
+    "equal_permuted"
+  ],
+  "tau": 10,
+  "starts": 3,
+  "max_iter": 200,
+  "candidates": [
+    "PCA10",
+    "PCdiag50"
+  ],
+  "primary_selection": "validation mean one-step Gaussian covariance score (logdet M + zT inv(M) z)/50",
+  "secondary_selection": "validation mean (Frobenius_squared(M)-2 zT M z)/50",
+  "downstream": "MENS re-ranked within train-only hard groups, normalized to correlation",
+  "refit_after_validation": false,
+  "selection_ties": "PCdiag50",
+  "truth_use": "evaluation only after choosing",
+  "target": "latent true-state correlation, not raw-return covariance",
+  "scope": "fixed regime mechanism over train/validation/test, no concept drift"
+}
