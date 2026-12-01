@@ -1,0 +1,14 @@
+{
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_daily_CSV.zip",
+  "sha256": "b9d36d571e968d71f7b03207e7fed6398554f953719b8c1bf3ee3ad8d00e7520",
+  "header": "This file was created using the 202609 CRSP database.",
+  "access_date": "2026-11-29",
+  "first": "2007-01-03",
+  "last": "2025-12-31",
+  "rows": 4780,
+  "columns": 49,
+  "removed_missing_rows": 0,
+  "weighting": "value weighted",
+  "units": "decimal returns",
+  "vintage_caveat": "Retrospective revised database, not point-in-time vintage."
+}
