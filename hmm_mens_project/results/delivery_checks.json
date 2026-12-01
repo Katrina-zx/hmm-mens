@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "report_pages": 16,
+  "new_pages_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "remaining_pages": "pixel-identical to previously reviewed baseline",
+  "new_simulation_rows": 4800,
+  "new_real_rows": 1496,
+  "new_causality_comparisons": 1624,
+  "new_real_reproduction_max_summary_difference": 7.771561172376096e-16
+}

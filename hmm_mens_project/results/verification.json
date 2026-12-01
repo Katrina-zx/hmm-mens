@@ -1,0 +1,31 @@
+{
+  "MENS": {
+    "status": "passed",
+    "checks": [
+      "Hilbert kernel vs independent principal-value quadrature",
+      "finite kernel boundary limits",
+      "PAV pooled-block solution",
+      "rank invariance",
+      "zero score means",
+      "LW matches identity-target formula",
+      "symmetry and positivity",
+      "unit diagonal after correlation normalization"
+    ]
+  },
+  "HMM": {
+    "status": "passed",
+    "checks": [
+      "forward-backward vs exhaustive 32-path posterior",
+      "expected transitions vs exhaustive paths",
+      "likelihood vs exhaustive paths",
+      "posterior and transition row normalization",
+      "fixed penalized objective nondecrease"
+    ]
+  },
+  "new_checks": {
+    "independent_QLIKE_inverse": 100,
+    "QLIKE_eigenvalue_identity": 100,
+    "mixture_bound": 100,
+    "selection_bound": 100
+  }
+}

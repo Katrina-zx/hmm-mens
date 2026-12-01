@@ -1,0 +1,19 @@
+{
+  "simulation_replications": 40,
+  "simulation_scenarios": 5,
+  "simulation_fits": 80,
+  "simulation_converged": 80,
+  "real_fits": 128,
+  "real_converged": 128,
+  "real_fallback": 0,
+  "real_folds": 64,
+  "real_days": 4024,
+  "real_start": "2010-01-04",
+  "real_end": "2025-12-31",
+  "real_selected": {
+    "PCdiagAll": 54,
+    "PCA10": 10
+  },
+  "causal_future_perturbation_checks": 128,
+  "unadjusted_intervals": true
+}
