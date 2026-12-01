@@ -1,0 +1,7 @@
+fold,ewma_lambda,ewma_shrink,frozen_choice,model,converged,fallback,last_train,last_validation,first_test
+0,0.995,0.2,EWMAselected,PCA10,True,False,2025-07-02,2025-12-31,2026-01-02
+0,0.995,0.2,EWMAselected,PCdiagAll,True,False,2025-07-02,2025-12-31,2026-01-02
+1,0.995,0.2,EWMAselected,PCA10,True,False,2025-10-01,2026-04-02,2026-04-06
+1,0.995,0.2,EWMAselected,PCdiagAll,True,False,2025-10-01,2026-04-02,2026-04-06
+2,0.995,0.2,EWMAselected,PCA10,True,False,2025-12-31,2026-07-06,2026-07-07
+2,0.995,0.2,EWMAselected,PCdiagAll,True,False,2025-12-31,2026-07-06,2026-07-07

@@ -1,0 +1,13 @@
+{
+  "sim_fits": 80,
+  "sim_converged": 80,
+  "real_fits": 6,
+  "real_converged": 6,
+  "real_days": 187,
+  "real_start": "2026-01-02",
+  "real_end": "2026-09-30",
+  "real_folds": 3,
+  "future_checks": 1624,
+  "simulations": 200,
+  "independent_lower_bound_checks": 100
+}
